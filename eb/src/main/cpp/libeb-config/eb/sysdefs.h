@@ -1,0 +1,5 @@
+#define EB_VERSION_STRING "4.4.1"
+#define EB_VERSION_MAJOR 4
+#define EB_VERSION_MINOR 4
+//#define EB_ENABLE_EBNET 1
+//#define EB_ENABLE_PTHREAD 1

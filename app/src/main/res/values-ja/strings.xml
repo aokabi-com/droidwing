@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="process_text_label">DroidWingで調べる</string>
+
+    <string name="tab_search">検索</string>
+    <string name="tab_bookmarks">ブックマーク</string>
+    <string name="tab_history">履歴</string>
+    <string name="tab_recent">最近</string>
+    <string name="tab_most_viewed">よく見る</string>
+    <string name="dictionaries">辞書</string>
+    <string name="settings">設定</string>
+
+    <string name="back">戻る</string>
+    <string name="close">閉じる</string>
+    <string name="save">保存</string>
+    <string name="delete">削除</string>
+    <string name="cancel">キャンセル</string>
+    <string name="remove">削除</string>
+    <string name="edit">編集</string>
+    <string name="more">その他のオプション</string>
+    <string name="clear">クリア</string>
+    <string name="grant">許可する</string>
+
+    <string name="search_hint">辞書を検索</string>
+    <string name="speak_to_search">音声で検索</string>
+    <string name="search_mode_starts_with">前方一致</string>
+    <string name="search_mode_ends_with">後方一致</string>
+    <string name="search_mode_exact">完全一致</string>
+    <string name="no_results">見つかりませんでした。</string>
+    <string name="no_dictionaries">使用できる辞書がありません。</string>
+    <string name="manage_dictionaries">辞書を設定する</string>
+
+    <string name="add_bookmark">ブックマークに追加</string>
+    <string name="remove_bookmark">ブックマークから削除</string>
+    <string name="note">メモ</string>
+    <string name="open_in_browser">ブラウザで開く</string>
+    <string name="previous_entry">前の項目</string>
+    <string name="next_entry">次の項目</string>
+    <string name="entry_unavailable">この項目を表示できません。辞書が見つからない可能性があります。</string>
+    <string name="media_unavailable">メディアを再生できません。</string>
+    <string name="no_app_for_media">この動画を再生できるアプリがありません。</string>
+
+    <string name="no_bookmarks">ブックマークした項目がここに表示されます。</string>
+    <string name="no_history">開いた項目がここに表示されます。</string>
+    <string name="confirm_remove_bookmark">「%s」をブックマークから削除しますか？</string>
+    <string name="confirm_remove_history">「%s」を履歴から削除しますか？</string>
+    <string name="clear_history">履歴を消去</string>
+    <string name="confirm_clear_history">履歴をすべて消去しますか？ブックマークとメモは残ります。</string>
+
+    <string name="rescan">辞書を検出</string>
+    <string name="add_web_dictionary">Web辞書</string>
+    <string name="edit_dictionary">辞書を編集</string>
+    <string name="no_dictionaries_help">EPWING辞書（CATALOGまたはCATALOGSファイルを含むフォルダ）を\n%s\nにコピーするか、下でフォルダを追加して検出してください。Appendixは辞書と同じ場所の「&lt;辞書フォルダ名&gt;_appendix」フォルダに置きます。</string>
+    <string name="dictionary_folders">辞書フォルダ</string>
+    <string name="app_folder">アプリ専用ストレージ（権限不要）</string>
+    <string name="add_folder">フォルダを追加</string>
+    <string name="remove_folder">フォルダを削除</string>
+    <string name="folder_not_accessible">アクセスできません。タップして許可してください。</string>
+    <string name="dictionary_unavailable">見つかりません</string>
+    <string name="confirm_delete_dictionary">「%s」を削除しますか？この辞書の履歴とブックマークも削除されます。ファイルは削除されません。</string>
+    <string name="move_up">上へ移動</string>
+    <string name="move_down">下へ移動</string>
+    <string name="name">名前</string>
+    <string name="max_hits">最大件数</string>
+    <string name="url">URL</string>
+    <string name="url_help" formatted="false">%s は検索語に置き換えられます。</string>
+    <string name="choose_preset">一覧から選ぶ…</string>
+    <string name="open_externally">常にブラウザで開く</string>
+    <string name="duplicate_dictionary_name">同じ名前の辞書がすでにあります。</string>
+    <string name="preset_custom">カスタム</string>
+    <string name="advanced_settings">高度な設定</string>
+    <string name="ok">OK</string>
+    <string name="open_externally_unavailable">POSTやヘッダを使う場合は使えません</string>
+    <string name="http_method">メソッド</string>
+    <string name="http_headers">ヘッダ</string>
+    <string name="http_headers_help">1行に1つ「名前: 値」の形式で入力します。</string>
+    <string name="http_headers_post_unsupported">POSTではヘッダを送信できません。</string>
+    <string name="http_body">ボディ</string>
+    <string name="http_body_help" formatted="false">フォームデータとして送信されます。%s は検索語に置き換えられます。</string>
+    <string name="http_body_get_unused">POSTのときだけ送信されます。</string>
+    <string name="storage_permission_title">ファイルへのアクセスを許可</string>
+    <string name="storage_permission_message">\n%s\nの辞書を読むには「すべてのファイルへのアクセス」が必要です。権限が不要なアプリ専用ストレージに辞書をコピーする方法もあります。</string>
+
+    <string name="settings_display">表示</string>
+    <string name="settings_behavior">操作</string>
+    <string name="settings_backup">バックアップ</string>
+    <string name="max_hits_override">辞書ごとの最大件数</string>
+    <string name="max_hits_use_dictionary">各辞書の設定に従う</string>
+    <string name="settings_about">このアプリについて</string>
+    <string name="theme">テーマ</string>
+    <string name="theme_system">システムの設定に従う</string>
+    <string name="theme_light">ライト</string>
+    <string name="theme_dark">ダーク</string>
+    <string name="text_size">文字サイズ</string>
+    <string name="inline_images">画像を本文中に表示</string>
+    <string name="inline_images_summary">図版をリンクではなく本文の中に表示します</string>
+    <string name="focus_search_on_start">起動時に検索欄にフォーカス</string>
+    <string name="focus_search_on_start_summary">アプリを開いたときにキーボードを表示します</string>
+    <string name="swipe_between_entries">スワイプで項目を移動</string>
+    <string name="swipe_between_entries_summary">左右にスワイプして前後の検索結果を開きます</string>
+    <string name="voice_search_language">音声検索の言語</string>
+    <string name="backup">バックアップ</string>
+    <string name="backup_summary">辞書の設定・履歴・ブックマーク・メモをファイルに保存します</string>
+    <string name="restore">復元</string>
+    <string name="restore_summary">バックアップファイルで現在のデータを置き換えます（DroidWing 0.9のバックアップも使えます）</string>
+    <string name="backup_done">バックアップを保存しました。</string>
+    <string name="restore_done">バックアップを復元しました。</string>
+    <string name="backup_failed">処理に失敗しました。</string>
+    <string name="version">バージョン %s</string>
+    <string name="eb_library">EB ライブラリ</string>
+    <string name="eb_library_credit">このアプリは笠原基之氏が開発した EB ライブラリを使用しています。</string>
+
+    <string name="preset_wikipedia_ja">Wikipedia（日本語）</string>
+    <string name="preset_wikipedia_en">Wikipedia（英語）</string>
+    <string name="preset_kotobank">コトバンク</string>
+    <string name="preset_weblio">Weblio辞書</string>
+    <string name="preset_weblio_english">Weblio英和和英</string>
+    <string name="preset_weblio_thesaurus">Weblio類語辞典</string>
+    <string name="preset_cambridge">Cambridge Dictionary</string>
+    <string name="preset_merriam_webster">Merriam-Webster</string>
+    <string name="preset_google">Google</string>
+    <string name="preset_google_images">Google 画像検索</string>
+    <string name="preset_google_maps">Google マップ</string>
+    <string name="preset_google_translate">Google 翻訳</string>
+    <string name="preset_amazon_jp">Amazon.co.jp</string>
+    <string name="preset_wiktionary_ja">ウィクショナリー（日本語）</string>
+    <string name="preset_wiktionary_en">ウィクショナリー（英語）</string>
+    <string name="preset_jisho">Jisho.org</string>
+    <string name="preset_etymonline">Online Etymology Dictionary</string>
+    <string name="preset_oxford_learners">Oxford Learner\'s Dictionaries</string>
+    <string name="preset_longman">Longman Dictionary</string>
+    <string name="preset_deepl">DeepL 翻訳</string>
+    <string name="preset_reverso_context">Reverso Context</string>
+    <string name="preset_youglish">YouGlish</string>
+    <string name="preset_google_scholar">Google Scholar</string>
+
+    <!-- Help -->
+    <string name="help">使い方</string>
+    <string name="help_summary">検索、Web辞書、EPWING辞書について</string>
+    <string name="help_search_title">検索</string>
+    <string name="help_search">検索欄に単語を入力すると、有効なすべての辞書をまとめて検索します。「前方一致」「後方一致」「完全一致」で一致のしかたを切り替えられます。結果をタップすると項目を表示します。</string>
+    <string name="help_web_title">EPWING辞書がなくてもWeb辞書で使えます</string>
+    <string name="help_web">EPWING辞書を持っていなくても使えます。WikipediaやCambridge DictionaryなどのWeb辞書は、検索語をそのサイトで調べたページを表示します。最初からWikipediaを登録してあります。「辞書」タブの「Web辞書」から追加できます。</string>
+    <string name="help_epwing_title">EPWING辞書</string>
+    <string name="help_epwing">EPWING辞書（CATALOGまたはCATALOGSファイルを含むフォルダ）を持っている場合は、「辞書」タブに表示されるフォルダにコピーするか、辞書のあるフォルダを追加してください。「辞書」タブでは辞書の有効/無効や並び順も変えられます。</string>
+    <string name="help_lists_title">履歴とブックマーク</string>
+    <string name="help_lists">表示した項目は「履歴」に残ります。項目の画面からブックマークやメモを付けられます。</string>
+</resources>

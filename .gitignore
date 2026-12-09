@@ -1,0 +1,22 @@
+.DS_Store
+
+# Gradle / Android Studio
+.gradle/
+.kotlin/
+build/
+.idea/
+*.iml
+.cxx/
+.externalNativeBuild/
+captures/
+local.properties
+
+# Secrets
+keystore.properties
+*.keystore
+*.jks
+secure.properties
+
+# Reference copy of the 0.9 project and test dictionaries (not redistributable)
+/ref/
+/dict/

@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">DroidWing</string>
+    <string name="process_text_label">Look up in DroidWing</string>
+
+    <!-- Navigation -->
+    <string name="tab_search">Search</string>
+    <string name="tab_bookmarks">Bookmarks</string>
+    <string name="tab_history">History</string>
+    <string name="tab_recent">Recent</string>
+    <string name="tab_most_viewed">Most viewed</string>
+    <string name="dictionaries">Dictionaries</string>
+    <string name="settings">Settings</string>
+
+    <!-- Common -->
+    <string name="back">Back</string>
+    <string name="close">Close</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="remove">Remove</string>
+    <string name="edit">Edit</string>
+    <string name="more">More options</string>
+    <string name="clear">Clear</string>
+    <string name="grant">Allow</string>
+
+    <!-- Search -->
+    <string name="search_hint">Search dictionaries</string>
+    <string name="speak_to_search">Speak to search</string>
+    <string name="search_mode_starts_with">Starts with</string>
+    <string name="search_mode_ends_with">Ends with</string>
+    <string name="search_mode_exact">Exact</string>
+    <string name="no_results">No entries found.</string>
+    <string name="no_dictionaries">No dictionaries are available yet.</string>
+    <string name="manage_dictionaries">Set up dictionaries</string>
+
+    <!-- Article -->
+    <string name="add_bookmark">Add bookmark</string>
+    <string name="remove_bookmark">Remove bookmark</string>
+    <string name="note">Note</string>
+    <string name="open_in_browser">Open in browser</string>
+    <string name="previous_entry">Previous entry</string>
+    <string name="next_entry">Next entry</string>
+    <string name="entry_unavailable">This entry cannot be shown. The dictionary may have been removed.</string>
+    <string name="media_unavailable">The media cannot be played.</string>
+    <string name="no_app_for_media">No app can play this movie.</string>
+
+    <!-- Bookmarks / history -->
+    <string name="no_bookmarks">Entries you bookmark appear here.</string>
+    <string name="no_history">Entries you open appear here.</string>
+    <string name="confirm_remove_bookmark">Remove “%s” from bookmarks?</string>
+    <string name="confirm_remove_history">Remove “%s” from history?</string>
+    <string name="clear_history">Clear history</string>
+    <string name="confirm_clear_history">Clear all history? Bookmarks and notes are kept.</string>
+
+    <!-- Dictionaries -->
+    <string name="rescan">Scan for dictionaries</string>
+    <string name="add_web_dictionary">Web dictionary</string>
+    <string name="edit_dictionary">Edit dictionary</string>
+    <string name="no_dictionaries_help">Copy EPWING dictionaries (folders containing a CATALOG or CATALOGS file) into\n%s\nor add a folder below, then scan. Put appendix data in a folder named “&lt;dictionary&gt;_appendix” next to the dictionary.</string>
+    <string name="dictionary_folders">Dictionary folders</string>
+    <string name="app_folder">App storage (no permission needed)</string>
+    <string name="add_folder">Add folder</string>
+    <string name="remove_folder">Remove folder</string>
+    <string name="folder_not_accessible">Not accessible. Tap to allow access.</string>
+    <string name="dictionary_unavailable">Not found</string>
+    <string name="confirm_delete_dictionary">Delete “%s”? Its history and bookmarks are also deleted. Files are not deleted.</string>
+    <string name="move_up">Move up</string>
+    <string name="move_down">Move down</string>
+    <string name="name">Name</string>
+    <string name="max_hits">Max hits</string>
+    <string name="url">URL</string>
+    <string name="url_help" formatted="false">%s is replaced with the search text.</string>
+    <string name="choose_preset">Choose from list…</string>
+    <string name="open_externally">Always open in browser</string>
+    <string name="duplicate_dictionary_name">A dictionary with this name already exists.</string>
+    <string name="preset_custom">Custom</string>
+    <string name="advanced_settings">Advanced settings</string>
+    <string name="ok">OK</string>
+    <string name="open_externally_unavailable">Not available with POST or custom headers</string>
+    <string name="http_method">Method</string>
+    <string name="http_headers">Headers</string>
+    <string name="http_headers_help">One “Name: value” per line.</string>
+    <string name="http_headers_post_unsupported">Headers can’t be sent with POST.</string>
+    <string name="http_body">Body</string>
+    <string name="http_body_help" formatted="false">Sent as form data. %s is replaced with the search text.</string>
+    <string name="http_body_get_unused">Only sent with POST.</string>
+    <string name="storage_permission_title">Allow file access</string>
+    <string name="storage_permission_message">To read dictionaries in\n%s\nDroidWing needs access to all files. Alternatively, copy dictionaries into app storage, which needs no permission.</string>
+
+    <!-- Settings -->
+    <string name="settings_display">Display</string>
+    <string name="settings_behavior">Behavior</string>
+    <string name="settings_backup">Backup</string>
+    <string name="max_hits_override">Max hits per dictionary</string>
+    <string name="max_hits_use_dictionary">Use each dictionary’s setting</string>
+    <string name="settings_about">About</string>
+    <string name="theme">Theme</string>
+    <string name="theme_system">System default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="text_size">Text size</string>
+    <string name="inline_images">Show images inline</string>
+    <string name="inline_images_summary">Show pictures in entries instead of links</string>
+    <string name="focus_search_on_start">Focus search box on start</string>
+    <string name="focus_search_on_start_summary">Show the keyboard when the app opens</string>
+    <string name="swipe_between_entries">Swipe between entries</string>
+    <string name="swipe_between_entries_summary">Swipe left or right to open the next or previous result</string>
+    <string name="voice_search_language">Voice search language</string>
+    <string name="backup">Back up</string>
+    <string name="backup_summary">Save dictionaries settings, history, bookmarks and notes to a file</string>
+    <string name="restore">Restore</string>
+    <string name="restore_summary">Replace current data with a backup file (DroidWing 0.9 backups are also accepted)</string>
+    <string name="backup_done">Backup saved.</string>
+    <string name="restore_done">Backup restored.</string>
+    <string name="backup_failed">The operation failed.</string>
+    <string name="version">Version %s</string>
+    <string name="eb_library">EB Library</string>
+    <string name="eb_library_credit">This app uses the EB Library by Motoyuki Kasahara.</string>
+
+    <!-- Web dictionary presets -->
+    <string name="preset_wikipedia_ja">Wikipedia (Japanese)</string>
+    <string name="preset_wikipedia_en">Wikipedia (English)</string>
+    <string name="preset_kotobank">Kotobank</string>
+    <string name="preset_weblio">Weblio</string>
+    <string name="preset_weblio_english">Weblio English-Japanese</string>
+    <string name="preset_weblio_thesaurus">Weblio Thesaurus</string>
+    <string name="preset_cambridge">Cambridge Dictionary</string>
+    <string name="preset_merriam_webster">Merriam-Webster</string>
+    <string name="preset_google">Google</string>
+    <string name="preset_google_images">Google Images</string>
+    <string name="preset_google_maps">Google Maps</string>
+    <string name="preset_google_translate">Google Translate</string>
+    <string name="preset_amazon_jp">Amazon.co.jp</string>
+    <string name="preset_wiktionary_ja">Wiktionary (Japanese)</string>
+    <string name="preset_wiktionary_en">Wiktionary (English)</string>
+    <string name="preset_jisho">Jisho.org</string>
+    <string name="preset_etymonline">Online Etymology Dictionary</string>
+    <string name="preset_oxford_learners">Oxford Learner\'s Dictionaries</string>
+    <string name="preset_longman">Longman Dictionary</string>
+    <string name="preset_deepl">DeepL</string>
+    <string name="preset_reverso_context">Reverso Context</string>
+    <string name="preset_youglish">YouGlish</string>
+    <string name="preset_google_scholar">Google Scholar</string>
+
+    <!-- Help -->
+    <string name="help">How to use</string>
+    <string name="help_summary">Searching, web dictionaries and EPWING dictionaries</string>
+    <string name="help_search_title">Search</string>
+    <string name="help_search">Type a word in the search box to look it up in all enabled dictionaries at once. Use Starts with, Ends with or Exact to change how words are matched. Tap a result to read the entry.</string>
+    <string name="help_web_title">No EPWING dictionaries? Use web dictionaries</string>
+    <string name="help_web">You can use DroidWing without EPWING dictionaries. Web dictionaries such as Wikipedia and Cambridge Dictionary look your search up on the site and show the page. Wikipedia is added for you; add more from Dictionaries &gt; Web dictionary.</string>
+    <string name="help_epwing_title">EPWING dictionaries</string>
+    <string name="help_epwing">If you own EPWING dictionaries (folders containing a CATALOG or CATALOGS file), copy them to the folder shown in Dictionaries, or add the folder they are in. In Dictionaries you can also turn dictionaries on or off and change their order.</string>
+    <string name="help_lists_title">History and bookmarks</string>
+    <string name="help_lists">Entries you open are saved to History. Bookmark entries or add notes to them from the entry screen.</string>
+</resources>
