@@ -36,6 +36,20 @@ DroidWing は Google Play では配布していません。APK ファイルを�
 [Obtainium](https://github.com/ImranR98/Obtainium) にこのページの URL を
 登録してください。
 
+### 公式版の確認
+
+公式版の APK は、このリポジトリの Releases でのみ配布しています。
+公式版は次の証明書で署名されています（SHA-256 フィンガープリント）。
+
+```
+45:70:62:3D:22:55:8B:A9:9B:CE:CD:CE:FF:21:DD:FA:8F:08:C1:E9:6C:19:97:FE:AD:BA:09:2F:D7:AD:30:BD
+```
+
+Android では [AppVerifier](https://github.com/soupslurpr/AppVerifier) などのアプリで、
+PC では Android SDK の `apksigner verify --print-certs DroidWing-x.y.z.apk` で
+確認できます（コロンの有無や大文字・小文字の違いは無視してください）。
+値が異なる APK は公式版ではありません。
+
 ## 使い方
 
 ### Web 辞書
